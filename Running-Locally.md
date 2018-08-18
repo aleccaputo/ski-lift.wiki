@@ -1,4 +1,4 @@
-1. If on windows Add C:\Users\{USERNAME}\AppData\Local\Android\Sdk\platform-tools to the System Variable named Path (from https://medium.com/@psyanite/how-to-use-genymotion-with-expo-cc52815928cf)
+1. If on windows Add `C:\Users\{USERNAME}\AppData\Local\Android\Sdk\platform-tools` to the System Variable named Path (from https://medium.com/@psyanite/how-to-use-genymotion-with-expo-cc52815928cf)
 
 2. Run Genymotion and add a new virtual device (I have a Pixel XL)
 
