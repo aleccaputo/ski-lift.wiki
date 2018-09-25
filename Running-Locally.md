@@ -2,7 +2,7 @@
 
 2. Run Genymotion and add a new virtual device (I have a Pixel XL)
 
-3. Now in the repository run `expo start` in the terminal. It should open a web page.3
+3. Now in the repository run `expo start` in the terminal. It should open a web page.
 
 4. Click on `Run on Android device/emulator`
 
